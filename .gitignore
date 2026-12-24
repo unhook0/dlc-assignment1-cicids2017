@@ -1,0 +1,13 @@
+# dataset and run artefacts (too large, reproducible)
+data/
+cache/
+figures/
+*.csv
+*.zip
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+# course material that isn't mine to publish
+assignment черновая/
+# Word lock files
+~$*
